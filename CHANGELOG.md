@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 · Bounded predictive recovery
+
+Added [one fixed two-model simulation](studies/2026-12-22_predictive-recovery/README.md) with 32 datasets per generating vector and 350 assumed choices per condition. Commit 70e361f froze the 128 single-only fits and scoring rule before transfer. Added six-order scores, Wilson intervals, an optimizer audit, one figure and read-only regression checks. Retained all 64 datasets, including one finite BASE estimate with a convergence warning. Historical analyses and architectures are unchanged.
+
 ## 2026-12-22 · One controlled order-sensitive Markov comparison
 
 Added [central relaxation](studies/2026-12-22_central-relaxation/README.md) in a new study directory. Commit 801562b records the protocol, bounded single-only fit, all 88 starts, 10 refinements and the frozen model before the comparison. The following commit adds all six predictions, the independent BASE comparison, C00327 on a separate exploratory page, local sensitivity and boundary diagnostics, numerical validation by uniformization and regression tests. No previous archive changed.

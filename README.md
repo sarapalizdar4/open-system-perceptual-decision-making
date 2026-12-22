@@ -22,6 +22,12 @@ How much can five single-pulse accuracies tell us about the order of two unequal
 
 A coherence-independent return toward the center allows classical order effects. On all six ordered accuracies, BASE scored 4.37 pp RMSE and the new classical fit scored 11.15 pp against Kiani’s gap-pooled means. Both missed primacy in the weakest pair. The classical estimate was on the zero reverse evidence rate boundary. C00327 remains exploratory. Use the study’s own replay instructions to regenerate these results separately from the five original snapshots.
 
+## Bounded predictive model recovery
+
+[Design, results and replay](studies/2026-12-22_predictive-recovery/README.md) · [Summary figure](studies/2026-12-22_predictive-recovery/results/Kiani_Predictive_Recovery.png) · [Paired RMSE scores](studies/2026-12-22_predictive-recovery/results/scores.csv)
+
+With 350 assumed trials per condition and zero gap throughout, six held-out orders recovered BASE on 19 of 32 synthetic datasets and Markov on 30 of 32. Recovery was asymmetric at the two original fitted vectors. All 64 datasets remained in the comparison.
+
 ## What was independently predicted?
 
 The recency contrast is weak → strong accuracy minus strong → weak accuracy, in percentage points. Single RMSE is in percentage points. Model predictions use a zero gap. The observed comparison bars pool **0, 120, 360 and 1,080 ms gaps** and subjects.

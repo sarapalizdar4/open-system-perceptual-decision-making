@@ -1,0 +1,94 @@
+{
+  "rows_by_generator": {
+    "BASE": {
+      "n": 32,
+      "BASE": 19,
+      "Markov": 13,
+      "tie": 0,
+      "unscorable": 0,
+      "correct": 19,
+      "rate": 0.59375,
+      "wilson95": [
+        0.4226002487538287,
+        0.7448036515733456
+      ]
+    },
+    "Markov": {
+      "n": 32,
+      "BASE": 2,
+      "Markov": 30,
+      "tie": 0,
+      "unscorable": 0,
+      "correct": 30,
+      "rate": 0.9375,
+      "wilson95": [
+        0.7985287685584542,
+        0.982689432968359
+      ]
+    }
+  },
+  "optimization": {
+    "BASE": {
+      "attempts": {
+        "B": {
+          "attempts": 128,
+          "unsuccessful": 81,
+          "stop_reasons": {
+            "5": 81
+          }
+        },
+        "NM": {
+          "attempts": 64,
+          "unsuccessful": 58,
+          "stop_reasons": {
+            "1": 58
+          }
+        },
+        "TRF": {
+          "attempts": 93,
+          "unsuccessful": 3,
+          "stop_reasons": {
+            "0": 3
+          }
+        }
+      },
+      "missing_fit_ids": [],
+      "unconverged_selected_ids": [
+        11
+      ],
+      "failed_transfer_ids": []
+    },
+    "Markov": {
+      "attempts": {
+        "NM": {
+          "attempts": 5632,
+          "unsuccessful": 18,
+          "stop_reasons": {
+            "Maximum number of function evaluations has been exceeded.": 18
+          }
+        },
+        "refine": {
+          "attempts": 18,
+          "unsuccessful": 1,
+          "stop_reasons": {
+            "ABNORMAL: ": 1
+          }
+        }
+      },
+      "missing_fit_ids": [],
+      "unconverged_selected_ids": [],
+      "failed_transfer_ids": []
+    }
+  },
+  "criterion": "Lower held-out six-condition RMSE in percentage points",
+  "tie_tolerance_pp": 1e-08,
+  "n_per_condition": 350,
+  "simulation_assumption": true,
+  "pulse_ms": 120,
+  "gap_ms": 0,
+  "hashes": {
+    "predictions.json": "c098a091a9db8ccbc72c474d541f53d15cc27fb5a50fd30e9602fc3aaa34b030",
+    "heldout.json": "d292886a9d02f6faac846f94de011abfcf8b9fc5cbb9a82e973d65f4a54736aa",
+    "scores.csv": "eabbdff941804c79a907e0106b60b73bccabd5a91bc5a6f8580e8385191c7209"
+  }
+}
