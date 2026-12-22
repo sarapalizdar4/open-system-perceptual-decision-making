@@ -1,0 +1,15 @@
+# Controlled comparison fixed before estimation
+
+Compare the existing frozen BASE with one classical birth–death process. Historical Kiani order outcomes are already known from earlier work. This is a fixed analysis of an existing dataset, without a new external test set.
+
+Use column populations and states j = 1,…,41. Write x = j − 21. K(c) retains the effective classical rates c(d ± m)/2, with coherence c in percentage-point units and omitted outward jumps. At each x ≠ 0, R moves one state toward zero at rate |x|, and R has no exit at zero. Its diagonal cancels the allowed outward flux. This fixes linear mean reversion since Rᵀ x = −x. The generator is Q(c) = K(c) + λR. There is one added scalar λ in inverse seconds. No other relaxation kernel is tested.
+
+The same initial pure amplitudes are proportional to exp(−(x/20)²/4). Use their squared magnitudes as the classical initial population. Pulse duration is T = 0.120 s, the gap is zero, the terminal readout gives weight one above the center, half at the center and zero below. Propagate the full population into the second pulse without a reset, decision or intermediate conditioning.
+
+Only the five nonzero Fig. 2A means enter estimation. Minimize 1,000 times summed equal-weight Bernoulli KL divergence. Use the original guards Tm/2 ≤ 5, Td/2 ≤ 25 and 0 ≤ m ≤ d, with positive d. Set 0 ≤ Tλ ≤ 5, spanning no relaxation to five mean-reversion time constants per pulse. This upper guard is an analysis choice. The three coordinates are log d, m/d and Tλ. No separate mixture coefficient is identifiable for this generator.
+
+Reuse the classical portions of all 88 original initial vectors, projected onto the effective products m and d. A single scrambled Sobol sequence (seed 61037, first 88 points of 128) supplies Tλ on [0,5]. The same adaptive Nelder–Mead budgets apply, 925 evaluations for each of the 64 main starts and 720 for each of the 24 supplementary starts. Use the same termination tolerances, a bounded L-BFGS-B refinement of unfinished starts only, and the original 10⁻⁷ scaled-loss tie rule preferring converged runs, initial stage and lower original start ID. Reuse starts directly without another screen. No secondary tuning or additional search.
+
+Assess constraints, converged solutions, spread of tied optima and the sensitivity of the five single predictions at the selected point via the Fréchet derivative. These local diagnostics cannot establish global uniqueness. Report a boundary or poorly constrained relaxation estimate without using any sequence result to change it.
+
+Save the estimates, optimizer records and checksums before computing sequences. Predict all six unequal orders. Compare zero-gap predictions with Kiani Fig. 3 aggregate accuracies pooled over gaps. Primary score is unweighted RMSE in percentage points over the six ordered accuracies. Lower RMSE wins this descriptive comparison. Recency is weak→strong minus strong→weak in percentage points. C00327 is a separate historical post hoc illustration, excluded from the primary comparison. Report all conditions regardless of performance. No further models or experiments.
