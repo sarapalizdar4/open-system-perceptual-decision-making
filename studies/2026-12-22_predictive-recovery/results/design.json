@@ -1,0 +1,1177 @@
+{
+  "truths": {
+    "BASE": {
+      "theta": [
+        533.3059584602619,
+        537.0182402652702,
+        14.604443011826564,
+        60.212203978450475,
+        0.5183796422476019
+      ],
+      "singles": [
+        0.5748267459059127,
+        0.6438400294024594,
+        0.7726811913570716,
+        0.9315560600892062,
+        0.9964657974684531
+      ],
+      "doubles": [
+        0.6705844360582007,
+        0.6154224103651578,
+        0.7954083843534607,
+        0.6721163485571888,
+        0.8320308414559815,
+        0.7886694280180764
+      ]
+    },
+    "Markov": {
+      "theta": [
+        2.904880308391957,
+        2.904880308391957,
+        12.19855496987707
+      ],
+      "singles": [
+        0.5791649165472682,
+        0.6513312641640827,
+        0.7739117390788494,
+        0.9270104092899439,
+        0.9972868634769851
+      ],
+      "doubles": [
+        0.8270078475714112,
+        0.746872629882914,
+        0.9401912452852729,
+        0.8025047740013825,
+        0.9486964126024735,
+        0.8846830215878105
+      ]
+    }
+  },
+  "coherence_pct": [
+    3.2,
+    6.4,
+    12.8,
+    25.6,
+    51.2
+  ],
+  "orders": [
+    [
+      3.2,
+      6.4
+    ],
+    [
+      6.4,
+      3.2
+    ],
+    [
+      3.2,
+      12.8
+    ],
+    [
+      12.8,
+      3.2
+    ],
+    [
+      6.4,
+      12.8
+    ],
+    [
+      12.8,
+      6.4
+    ]
+  ],
+  "n": 350,
+  "pulse_ms": 120,
+  "gap_ms": 0,
+  "simulation_assumption": true,
+  "seeds": [
+    {
+      "id": 0,
+      "generator": "BASE",
+      "rep": 0,
+      "seed_single": [
+        20261222,
+        0,
+        0,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "generator": "Markov",
+      "rep": 0,
+      "seed_single": [
+        20261222,
+        1,
+        0,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "generator": "BASE",
+      "rep": 1,
+      "seed_single": [
+        20261222,
+        0,
+        1,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "generator": "Markov",
+      "rep": 1,
+      "seed_single": [
+        20261222,
+        1,
+        1,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "generator": "BASE",
+      "rep": 2,
+      "seed_single": [
+        20261222,
+        0,
+        2,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "generator": "Markov",
+      "rep": 2,
+      "seed_single": [
+        20261222,
+        1,
+        2,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "generator": "BASE",
+      "rep": 3,
+      "seed_single": [
+        20261222,
+        0,
+        3,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "generator": "Markov",
+      "rep": 3,
+      "seed_single": [
+        20261222,
+        1,
+        3,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "generator": "BASE",
+      "rep": 4,
+      "seed_single": [
+        20261222,
+        0,
+        4,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "id": 9,
+      "generator": "Markov",
+      "rep": 4,
+      "seed_single": [
+        20261222,
+        1,
+        4,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "generator": "BASE",
+      "rep": 5,
+      "seed_single": [
+        20261222,
+        0,
+        5,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        5,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "generator": "Markov",
+      "rep": 5,
+      "seed_single": [
+        20261222,
+        1,
+        5,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        5,
+        1
+      ]
+    },
+    {
+      "id": 12,
+      "generator": "BASE",
+      "rep": 6,
+      "seed_single": [
+        20261222,
+        0,
+        6,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        6,
+        1
+      ]
+    },
+    {
+      "id": 13,
+      "generator": "Markov",
+      "rep": 6,
+      "seed_single": [
+        20261222,
+        1,
+        6,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        6,
+        1
+      ]
+    },
+    {
+      "id": 14,
+      "generator": "BASE",
+      "rep": 7,
+      "seed_single": [
+        20261222,
+        0,
+        7,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "id": 15,
+      "generator": "Markov",
+      "rep": 7,
+      "seed_single": [
+        20261222,
+        1,
+        7,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "id": 16,
+      "generator": "BASE",
+      "rep": 8,
+      "seed_single": [
+        20261222,
+        0,
+        8,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        8,
+        1
+      ]
+    },
+    {
+      "id": 17,
+      "generator": "Markov",
+      "rep": 8,
+      "seed_single": [
+        20261222,
+        1,
+        8,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        8,
+        1
+      ]
+    },
+    {
+      "id": 18,
+      "generator": "BASE",
+      "rep": 9,
+      "seed_single": [
+        20261222,
+        0,
+        9,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        9,
+        1
+      ]
+    },
+    {
+      "id": 19,
+      "generator": "Markov",
+      "rep": 9,
+      "seed_single": [
+        20261222,
+        1,
+        9,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        9,
+        1
+      ]
+    },
+    {
+      "id": 20,
+      "generator": "BASE",
+      "rep": 10,
+      "seed_single": [
+        20261222,
+        0,
+        10,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        10,
+        1
+      ]
+    },
+    {
+      "id": 21,
+      "generator": "Markov",
+      "rep": 10,
+      "seed_single": [
+        20261222,
+        1,
+        10,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        10,
+        1
+      ]
+    },
+    {
+      "id": 22,
+      "generator": "BASE",
+      "rep": 11,
+      "seed_single": [
+        20261222,
+        0,
+        11,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        11,
+        1
+      ]
+    },
+    {
+      "id": 23,
+      "generator": "Markov",
+      "rep": 11,
+      "seed_single": [
+        20261222,
+        1,
+        11,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        11,
+        1
+      ]
+    },
+    {
+      "id": 24,
+      "generator": "BASE",
+      "rep": 12,
+      "seed_single": [
+        20261222,
+        0,
+        12,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        12,
+        1
+      ]
+    },
+    {
+      "id": 25,
+      "generator": "Markov",
+      "rep": 12,
+      "seed_single": [
+        20261222,
+        1,
+        12,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        12,
+        1
+      ]
+    },
+    {
+      "id": 26,
+      "generator": "BASE",
+      "rep": 13,
+      "seed_single": [
+        20261222,
+        0,
+        13,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        13,
+        1
+      ]
+    },
+    {
+      "id": 27,
+      "generator": "Markov",
+      "rep": 13,
+      "seed_single": [
+        20261222,
+        1,
+        13,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        13,
+        1
+      ]
+    },
+    {
+      "id": 28,
+      "generator": "BASE",
+      "rep": 14,
+      "seed_single": [
+        20261222,
+        0,
+        14,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        14,
+        1
+      ]
+    },
+    {
+      "id": 29,
+      "generator": "Markov",
+      "rep": 14,
+      "seed_single": [
+        20261222,
+        1,
+        14,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        14,
+        1
+      ]
+    },
+    {
+      "id": 30,
+      "generator": "BASE",
+      "rep": 15,
+      "seed_single": [
+        20261222,
+        0,
+        15,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        15,
+        1
+      ]
+    },
+    {
+      "id": 31,
+      "generator": "Markov",
+      "rep": 15,
+      "seed_single": [
+        20261222,
+        1,
+        15,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        15,
+        1
+      ]
+    },
+    {
+      "id": 32,
+      "generator": "BASE",
+      "rep": 16,
+      "seed_single": [
+        20261222,
+        0,
+        16,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        16,
+        1
+      ]
+    },
+    {
+      "id": 33,
+      "generator": "Markov",
+      "rep": 16,
+      "seed_single": [
+        20261222,
+        1,
+        16,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        16,
+        1
+      ]
+    },
+    {
+      "id": 34,
+      "generator": "BASE",
+      "rep": 17,
+      "seed_single": [
+        20261222,
+        0,
+        17,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        17,
+        1
+      ]
+    },
+    {
+      "id": 35,
+      "generator": "Markov",
+      "rep": 17,
+      "seed_single": [
+        20261222,
+        1,
+        17,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        17,
+        1
+      ]
+    },
+    {
+      "id": 36,
+      "generator": "BASE",
+      "rep": 18,
+      "seed_single": [
+        20261222,
+        0,
+        18,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        18,
+        1
+      ]
+    },
+    {
+      "id": 37,
+      "generator": "Markov",
+      "rep": 18,
+      "seed_single": [
+        20261222,
+        1,
+        18,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        18,
+        1
+      ]
+    },
+    {
+      "id": 38,
+      "generator": "BASE",
+      "rep": 19,
+      "seed_single": [
+        20261222,
+        0,
+        19,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        19,
+        1
+      ]
+    },
+    {
+      "id": 39,
+      "generator": "Markov",
+      "rep": 19,
+      "seed_single": [
+        20261222,
+        1,
+        19,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        19,
+        1
+      ]
+    },
+    {
+      "id": 40,
+      "generator": "BASE",
+      "rep": 20,
+      "seed_single": [
+        20261222,
+        0,
+        20,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        20,
+        1
+      ]
+    },
+    {
+      "id": 41,
+      "generator": "Markov",
+      "rep": 20,
+      "seed_single": [
+        20261222,
+        1,
+        20,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        20,
+        1
+      ]
+    },
+    {
+      "id": 42,
+      "generator": "BASE",
+      "rep": 21,
+      "seed_single": [
+        20261222,
+        0,
+        21,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        21,
+        1
+      ]
+    },
+    {
+      "id": 43,
+      "generator": "Markov",
+      "rep": 21,
+      "seed_single": [
+        20261222,
+        1,
+        21,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        21,
+        1
+      ]
+    },
+    {
+      "id": 44,
+      "generator": "BASE",
+      "rep": 22,
+      "seed_single": [
+        20261222,
+        0,
+        22,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        22,
+        1
+      ]
+    },
+    {
+      "id": 45,
+      "generator": "Markov",
+      "rep": 22,
+      "seed_single": [
+        20261222,
+        1,
+        22,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        22,
+        1
+      ]
+    },
+    {
+      "id": 46,
+      "generator": "BASE",
+      "rep": 23,
+      "seed_single": [
+        20261222,
+        0,
+        23,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        23,
+        1
+      ]
+    },
+    {
+      "id": 47,
+      "generator": "Markov",
+      "rep": 23,
+      "seed_single": [
+        20261222,
+        1,
+        23,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        23,
+        1
+      ]
+    },
+    {
+      "id": 48,
+      "generator": "BASE",
+      "rep": 24,
+      "seed_single": [
+        20261222,
+        0,
+        24,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        24,
+        1
+      ]
+    },
+    {
+      "id": 49,
+      "generator": "Markov",
+      "rep": 24,
+      "seed_single": [
+        20261222,
+        1,
+        24,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        24,
+        1
+      ]
+    },
+    {
+      "id": 50,
+      "generator": "BASE",
+      "rep": 25,
+      "seed_single": [
+        20261222,
+        0,
+        25,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        25,
+        1
+      ]
+    },
+    {
+      "id": 51,
+      "generator": "Markov",
+      "rep": 25,
+      "seed_single": [
+        20261222,
+        1,
+        25,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        25,
+        1
+      ]
+    },
+    {
+      "id": 52,
+      "generator": "BASE",
+      "rep": 26,
+      "seed_single": [
+        20261222,
+        0,
+        26,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        26,
+        1
+      ]
+    },
+    {
+      "id": 53,
+      "generator": "Markov",
+      "rep": 26,
+      "seed_single": [
+        20261222,
+        1,
+        26,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        26,
+        1
+      ]
+    },
+    {
+      "id": 54,
+      "generator": "BASE",
+      "rep": 27,
+      "seed_single": [
+        20261222,
+        0,
+        27,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        27,
+        1
+      ]
+    },
+    {
+      "id": 55,
+      "generator": "Markov",
+      "rep": 27,
+      "seed_single": [
+        20261222,
+        1,
+        27,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        27,
+        1
+      ]
+    },
+    {
+      "id": 56,
+      "generator": "BASE",
+      "rep": 28,
+      "seed_single": [
+        20261222,
+        0,
+        28,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        28,
+        1
+      ]
+    },
+    {
+      "id": 57,
+      "generator": "Markov",
+      "rep": 28,
+      "seed_single": [
+        20261222,
+        1,
+        28,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        28,
+        1
+      ]
+    },
+    {
+      "id": 58,
+      "generator": "BASE",
+      "rep": 29,
+      "seed_single": [
+        20261222,
+        0,
+        29,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        29,
+        1
+      ]
+    },
+    {
+      "id": 59,
+      "generator": "Markov",
+      "rep": 29,
+      "seed_single": [
+        20261222,
+        1,
+        29,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        29,
+        1
+      ]
+    },
+    {
+      "id": 60,
+      "generator": "BASE",
+      "rep": 30,
+      "seed_single": [
+        20261222,
+        0,
+        30,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        30,
+        1
+      ]
+    },
+    {
+      "id": 61,
+      "generator": "Markov",
+      "rep": 30,
+      "seed_single": [
+        20261222,
+        1,
+        30,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        30,
+        1
+      ]
+    },
+    {
+      "id": 62,
+      "generator": "BASE",
+      "rep": 31,
+      "seed_single": [
+        20261222,
+        0,
+        31,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        0,
+        31,
+        1
+      ]
+    },
+    {
+      "id": 63,
+      "generator": "Markov",
+      "rep": 31,
+      "seed_single": [
+        20261222,
+        1,
+        31,
+        0
+      ],
+      "seed_double": [
+        20261222,
+        1,
+        31,
+        1
+      ]
+    }
+  ]
+}
