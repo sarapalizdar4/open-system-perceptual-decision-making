@@ -16,6 +16,12 @@ How much can five single-pulse accuracies tell us about the order of two unequal
 | 4. [Hamiltonian ablation](analyses/ablation/README.md) | Set H to zero, refit two effective classical rates using singles, freeze and propagate both orders independently. | [Comparison](analyses/ablation/Kiani_H0_Comparison.pdf) · [Checks](analyses/ablation/numerical_checks.json) |
 | 5. [Parameter recovery](analyses/recovery/README.md) | Four known generating vectors, two hypothetical trial counts, 64 replicates per cell. All 512 estimates retained. | [17-page study](analyses/recovery/Kiani_Recovery.pdf) · [Rates](analyses/recovery/rates.csv) · [Prediction uncertainty](analyses/recovery/uncertainty.csv) |
 
+## Controlled comparison added after the original archive
+
+[Single order-sensitive Markov comparator](studies/2026-12-22_central-relaxation/README.md) · [Paired-order figures](studies/2026-12-22_central-relaxation/results/Kiani_Markov_Comparison.pdf) · [Frozen estimate](studies/2026-12-22_central-relaxation/results/frozen.json)
+
+A coherence-independent return toward the center allows classical order effects. On all six ordered accuracies, BASE scored 4.37 pp RMSE and the new classical fit scored 11.15 pp against Kiani’s gap-pooled means. Both missed primacy in the weakest pair. The classical estimate was on the zero reverse evidence rate boundary. C00327 remains exploratory. Use the study’s own replay instructions to regenerate these results separately from the five original snapshots.
+
 ## What was independently predicted?
 
 The recency contrast is weak → strong accuracy minus strong → weak accuracy, in percentage points. Single RMSE is in percentage points. Model predictions use a zero gap. The observed comparison bars pool **0, 120, 360 and 1,080 ms gaps** and subjects.

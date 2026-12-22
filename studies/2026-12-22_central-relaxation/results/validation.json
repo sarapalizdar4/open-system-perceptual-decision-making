@@ -1,0 +1,5 @@
+{
+  "max_single_abs_fraction": 1.4432899320127035e-15,
+  "max_double_abs_fraction": 9.992007221626409e-16,
+  "method": "Independent row-stochastic Poisson uniformization on the frozen coefficients"
+}

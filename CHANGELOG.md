@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 · One controlled order-sensitive Markov comparison
+
+Added [central relaxation](studies/2026-12-22_central-relaxation/README.md) in a new study directory. Commit 801562b records the protocol, bounded single-only fit, all 88 starts, 10 refinements and the frozen model before the comparison. The following commit adds all six predictions, the independent BASE comparison, C00327 on a separate exploratory page, local sensitivity and boundary diagnostics, numerical validation by uniformization and regression tests. No previous archive changed.
+
 ## 2026-12-22 · Initial verified research archive
 
 This entry records the import date. The five stages retain their original numerical records and provenance. Their order reflects the analysis sequence.

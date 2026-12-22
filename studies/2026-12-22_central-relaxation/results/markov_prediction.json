@@ -1,0 +1,63 @@
+{
+  "orders": [
+    [
+      3.2,
+      6.4
+    ],
+    [
+      6.4,
+      3.2
+    ],
+    [
+      3.2,
+      12.8
+    ],
+    [
+      12.8,
+      3.2
+    ],
+    [
+      6.4,
+      12.8
+    ],
+    [
+      12.8,
+      6.4
+    ]
+  ],
+  "accuracy_pct": [
+    82.70078475714112,
+    74.68726298829141,
+    94.01912452852729,
+    80.25047740013825,
+    94.86964126024735,
+    88.46830215878106
+  ],
+  "checks": {
+    "max_generator_column_residual": 2.842170943040401e-14,
+    "max_propagator_mass_error": 1.9984014443252818e-15,
+    "min_propagator_entry": 0.0,
+    "readout_unit_commutator": 0.12485515419666451,
+    "pairs": [
+      {
+        "weak": 3.2,
+        "strong": 6.4,
+        "commutator_frobenius_per_s2": 3363.7827922056904,
+        "final_population_L1": 0.28110841490990257
+      },
+      {
+        "weak": 3.2,
+        "strong": 12.8,
+        "commutator_frobenius_per_s2": 10091.348376617061,
+        "final_population_L1": 0.7255644970903831
+      },
+      {
+        "weak": 6.4,
+        "strong": 12.8,
+        "commutator_frobenius_per_s2": 6727.5655844113735,
+        "final_population_L1": 0.4378930619411397
+      }
+    ]
+  },
+  "fit_sha256": "1b97104db7790401562e6b841fb7f39971a2fcc0b5ad602650c98b347a9e75f5"
+}
