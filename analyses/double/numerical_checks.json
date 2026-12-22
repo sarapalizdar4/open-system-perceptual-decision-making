@@ -1,0 +1,61 @@
+{
+  "theta": [
+    533.3059584602619,
+    537.0182402652702,
+    14.604443011826564,
+    60.212203978450475,
+    0.5183796422476019
+  ],
+  "pulse_seconds": 0.12,
+  "gap_seconds": 0,
+  "total_seconds": 0.24,
+  "max_single_probability_discrepancy": 3.3306690738754696e-15,
+  "states": {
+    "3.2": {
+      "trace_error": 1.2212553807043399e-15,
+      "hermiticity_error": 1.5265705193358035e-18,
+      "min_eigenvalue": 0.016677307440206606
+    },
+    "6.4": {
+      "trace_error": 1.4432900675161468e-15,
+      "hermiticity_error": 1.4118065053728293e-18,
+      "min_eigenvalue": 0.01012752337221448
+    },
+    "12.8": {
+      "trace_error": 3.9968028896983736e-15,
+      "hermiticity_error": 9.263427422397553e-19,
+      "min_eigenvalue": 0.0030565590525754496
+    },
+    "3.2,6.4": {
+      "trace_error": 2.9976121365447472e-15,
+      "hermiticity_error": 2.602649841337369e-18,
+      "min_eigenvalue": 0.009359603919465175
+    },
+    "6.4,3.2": {
+      "trace_error": 3.4416914709871524e-15,
+      "hermiticity_error": 6.28930718801125e-18,
+      "min_eigenvalue": 0.01424981479920573
+    },
+    "3.2,12.8": {
+      "trace_error": 4.8849841398064845e-15,
+      "hermiticity_error": 2.6020852139652106e-18,
+      "min_eigenvalue": 0.002814831543293945
+    },
+    "12.8,3.2": {
+      "trace_error": 5.55111512653201e-15,
+      "hermiticity_error": 3.037701541289887e-18,
+      "min_eigenvalue": 0.010755725900566159
+    },
+    "6.4,12.8": {
+      "trace_error": 5.218048221713564e-15,
+      "hermiticity_error": 2.637977740025101e-18,
+      "min_eigenvalue": 0.002167231372551639
+    },
+    "12.8,6.4": {
+      "trace_error": 5.9952043360761736e-15,
+      "hermiticity_error": 4.370558682921689e-18,
+      "min_eigenvalue": 0.004747792283222488
+    }
+  },
+  "independent_integration_max_probability_difference": 5.10702591327572e-15
+}

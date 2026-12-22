@@ -1,0 +1,18 @@
+{
+  "single": {
+    "purpose": "Only the five Fig. 2A means determine the optimization, exploration and candidate list.",
+    "loss": "1000 times summed Bernoulli KL",
+    "main_rmse_pp": 5.0,
+    "sensitivity_rmse_pp": 6.0,
+    "band_ends_pp": [3.1116962630101053, 3.5, 4, 5, 6],
+    "effective_similarity": "Within 0.002 of the archived four integrated coefficients as scales in maximum norm. Baseline retained first, then lower single loss."
+  },
+  "exploratory_comparison": {
+    "primary_max_order_error_pp": 5.0,
+    "more_stringent_max_order_error_pp": 4.0,
+    "moderate_delta2_tolerance_pp": 2.0,
+    "weak_primacy_floor_pp": -5.0,
+    "target": "Within 2 pp of the observed middle effect, -5 <= delta1 < 0, 0 < delta3 < delta2 and 6.4 then 12.8 strictly highest.",
+    "choice": "Within a single RMSE band and all six accuracy error limits, require the highest accuracy at 6.4 then 12.8 and delta2 > delta3 > 0. Prefer full target matches. If none, retain the closest near miss under the same rank and error requirements. Order by RMS deviation across all three effects, breaking ties by single loss. Report any missed criteria. Comparisons are exploratory only."
+  }
+}

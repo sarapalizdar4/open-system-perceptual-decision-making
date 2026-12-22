@@ -1,0 +1,9 @@
+# Tested on CPython 3.12.16 on Linux x86-64. See docs/Reproduction.md for native tools.
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+pandas==2.2.3
+nlopt==2.11.0
+reportlab==4.4.10
+Pillow==13.0.0
+PyMuPDF==1.26.6

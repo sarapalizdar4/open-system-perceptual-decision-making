@@ -1,0 +1,29 @@
+{
+  "sha256": "babdbf788bd7b8900a141f98d39aaf8f547d69467b76d4057a3ba178894e89fc",
+  "rules_sha256": "92bd1d192d331adeb858774dcc3b4fa4957ae43f4629a4136dd87d43599c935f",
+  "inputs": {
+    "baseline": 1,
+    "endpoint": 11,
+    "refit": 22,
+    "broad sample": 57344,
+    "neighborhood": 7694
+  },
+  "eligible": 36656,
+  "merged": 262,
+  "retained": {
+    "baseline": 1,
+    "endpoint": 7,
+    "neighborhood": 6648,
+    "broad sample": 29733,
+    "refit": 5
+  },
+  "count": 36394,
+  "main": 31018,
+  "band_counts": [
+    6633,
+    8271,
+    6808,
+    9306,
+    5376
+  ]
+}

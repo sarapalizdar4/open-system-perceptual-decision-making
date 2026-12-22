@@ -1,0 +1,98 @@
+[
+  {
+    "max_trace_error": 3.586020369547296e-14,
+    "max_hermiticity_error": 6.28930718801125e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": "BASE",
+    "max_single_error": 3.574918139293004e-14,
+    "max_double_error": 4.884981308350689e-15
+  },
+  {
+    "max_trace_error": 1.798561299894179e-14,
+    "max_hermiticity_error": 2.6033554533447312e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": "C00327",
+    "max_single_error": 1.6542323066914832e-14,
+    "max_double_error": 7.549516567451064e-15
+  },
+  {
+    "max_trace_error": 8.21565038222616e-15,
+    "max_hermiticity_error": 3.604857780700268e-17,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": "LOW",
+    "max_single_error": 8.215650382226158e-15,
+    "max_double_error": 4.107825191113079e-15
+  },
+  {
+    "max_trace_error": 3.7081449022494945e-14,
+    "max_hermiticity_error": 3.496446946337351e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": "HIGH",
+    "max_single_error": 3.697042672001771e-14,
+    "max_double_error": 3.885780586188048e-15
+  },
+  {
+    "max_trace_error": 6.3282722616158595e-15,
+    "max_hermiticity_error": 1.1301776699078355e-16,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 0,
+    "max_single_error": 2.4424906541753444e-15,
+    "max_double_error": 4.773959005888173e-15
+  },
+  {
+    "max_trace_error": 1.6653345369427942e-14,
+    "max_hermiticity_error": 3.903127820947816e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 1,
+    "max_single_error": 1.554312234475219e-14,
+    "max_double_error": 5.88418203051333e-15
+  },
+  {
+    "max_trace_error": 8.32667268468868e-14,
+    "max_hermiticity_error": 3.469454122204561e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 2,
+    "max_single_error": 8.22675261247241e-14,
+    "max_double_error": 2.4980018054066022e-14
+  },
+  {
+    "max_trace_error": 1.5210055438020453e-14,
+    "max_hermiticity_error": 6.992893892674703e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 3,
+    "max_single_error": 1.509903313490213e-14,
+    "max_double_error": 1.099120794378905e-14
+  },
+  {
+    "max_trace_error": 1.7763591931625194e-15,
+    "max_hermiticity_error": 1.5840153407047379e-15,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 4,
+    "max_single_error": 6.661338147750939e-16,
+    "max_double_error": 1.4432899320127035e-15
+  },
+  {
+    "max_trace_error": 1.7652547818171627e-14,
+    "max_hermiticity_error": 1.9713717777052458e-17,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 5,
+    "max_single_error": 1.7541523789077473e-14,
+    "max_double_error": 2.6645352591003757e-15
+  },
+  {
+    "max_trace_error": 4.9737991506047966e-14,
+    "max_hermiticity_error": 4.555305808434231e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 6,
+    "max_single_error": 4.9404924595819466e-14,
+    "max_double_error": 1.9539925233402755e-14
+  },
+  {
+    "max_trace_error": 3.930189507173054e-14,
+    "max_hermiticity_error": 2.60237730311911e-18,
+    "min_eigenvalue": -2.7202420325187453e-16,
+    "id": 7,
+    "max_single_error": 3.930189507173054e-14,
+    "max_double_error": 3.552713678800501e-15
+  }
+]

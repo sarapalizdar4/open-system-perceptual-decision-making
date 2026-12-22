@@ -1,0 +1,4 @@
+{"id": "C00327", "max_trace_error": 1.798561299894179e-14, "max_hermiticity_error": 2.6033554533447312e-18, "min_eigenvalue": -2.7202420325187453e-16, "max_single_abs_error": 1.6542323066914832e-14, "max_double_abs_error": 7.549516567451064e-15}
+{"id": "C31886", "max_trace_error": 1.3136853132104873e-14, "max_hermiticity_error": 5.188656295008392e-15, "min_eigenvalue": -2.7202420325187453e-16, "max_single_abs_error": 5.88418203051333e-15, "max_double_abs_error": 8.881784197001252e-15}
+{"id": "C32628", "max_trace_error": 1.3511170898649815e-14, "max_hermiticity_error": 4.714509713103483e-15, "min_eigenvalue": -2.7202420325187453e-16, "max_single_abs_error": 5.551115123125783e-15, "max_double_abs_error": 9.43689570931383e-15}
+{"id": "C32466", "max_trace_error": 1.1996668248807895e-14, "max_hermiticity_error": 5.5101053154323376e-15, "min_eigenvalue": -2.7202420325187453e-16, "max_single_abs_error": 5.329070518200751e-15, "max_double_abs_error": 7.105427357601002e-15}

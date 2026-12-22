@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Preserve the original bytes, including CRLF in the CSV writers and frozen JSON.
+analyses/** -text
+*.npz binary
+*.pdf binary
+*.png binary
+analyses/exploration/Kiani_Explorer.html -diff

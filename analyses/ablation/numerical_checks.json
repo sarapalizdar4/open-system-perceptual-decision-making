@@ -1,0 +1,75 @@
+{
+  "single_check_max_abs": 6.994405055138486e-15,
+  "pairs": [
+    {
+      "orders": [
+        {
+          "first": 3.2,
+          "second": 6.4,
+          "accuracy": 0.7136444297142551,
+          "dense_check": 0.7136444297142595
+        },
+        {
+          "first": 6.4,
+          "second": 3.2,
+          "accuracy": 0.7136444297142551,
+          "dense_check": 0.7136444297142595
+        }
+      ],
+      "delta_pp": 0.0,
+      "k_commutator_fro": 0.0,
+      "L_commutator_fro": 0.0,
+      "dense_delta_pp": 0.0,
+      "dense_vs_full": 4.3298697960381105e-15,
+      "sum_vs_full": 2.7755575615628914e-15
+    },
+    {
+      "orders": [
+        {
+          "first": 3.2,
+          "second": 12.8,
+          "accuracy": 0.8277965654952559,
+          "dense_check": 0.8277965654952646
+        },
+        {
+          "first": 12.8,
+          "second": 3.2,
+          "accuracy": 0.8277965654952558,
+          "dense_check": 0.8277965654952646
+        }
+      ],
+      "delta_pp": 1.1102230246251565e-14,
+      "k_commutator_fro": 0.0,
+      "L_commutator_fro": 0.0,
+      "dense_delta_pp": 0.0,
+      "dense_vs_full": 8.770761894538737e-15,
+      "sum_vs_full": 2.220446049250313e-15
+    },
+    {
+      "orders": [
+        {
+          "first": 6.4,
+          "second": 12.8,
+          "accuracy": 0.8712748949304635,
+          "dense_check": 0.8712748949304749
+        },
+        {
+          "first": 12.8,
+          "second": 6.4,
+          "accuracy": 0.8712748949304635,
+          "dense_check": 0.8712748949304749
+        }
+      ],
+      "delta_pp": 0.0,
+      "k_commutator_fro": 0.0,
+      "L_commutator_fro": 0.0,
+      "dense_delta_pp": 0.0,
+      "dense_vs_full": 1.1435297153639112e-14,
+      "sum_vs_full": 3.885780586188048e-15
+    }
+  ],
+  "max_trace_error": 7.549516567451064e-15,
+  "max_hermiticity_error": 0.0,
+  "min_eigenvalue": 3.337727911365988e-06,
+  "max_abs_delta_pp": 1.1102230246251565e-14
+}

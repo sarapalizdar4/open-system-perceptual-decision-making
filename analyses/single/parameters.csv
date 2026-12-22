@@ -1,0 +1,6 @@
+parameter,one_optimizer_solution,effective_product,units
+mu_Q,533.3059584602619,256.85100650511686,per_s_per_pct_point
+sigma_Q_squared,537.0182402652702,258.6389169961227,per_s
+mu_M,14.604443011826564,7.570645943696144,per_s_per_pct_point
+sigma_M_squared,60.212203978450475,31.21278075728879,per_s_per_pct_point
+alpha,0.5183796422476019,,dimensionless

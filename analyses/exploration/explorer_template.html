@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiani • Single-pulse fits and order effects</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#122d41;font:14px/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1280px;padding:26px;margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,36px);line-height:1.15;letter-spacing:-.04em;margin:8px 0 12px}h2{font-size:21px;letter-spacing:-.03em}h3{font-size:15px;letter-spacing:-.015em}p{color:#4b6170;font-size:13px}.eyebrow{font-size:11px;letter-spacing:.11em;font-weight:800;color:#007367;text-transform:uppercase}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.spread{justify-content:space-between}.panel{border:1px solid #d6e0e4;background:white;border-radius:14px;margin:18px 0;padding:20px}.chip{padding:4px 10px;border-radius:16px;background:#dff4ef;color:#00665d;font-size:12px;font-weight:700}.selected{font-weight:750;color:#00695d;background:#e6f5f2}.warn{color:#9e450b}.note{margin-top:12px}.muted{color:#576e7c}.cards{display:grid;grid-template-columns:repeat(4,1fr);margin:14px 0 18px;gap:10px}.card{padding:10px 12px;border-radius:8px;background:#f2f6f7}.card strong{display:block;font-size:23px;letter-spacing:-.035em}.card small,small{font-size:12px;color:#516775}.card span{font-size:13px;font-weight:500;letter-spacing:0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.grid p{font-size:12px;margin:2px 0 10px}table{width:100%;border-spacing:0;text-align:right;font-size:13px;white-space:nowrap}td,th{padding:7px 6px;border-bottom:1px solid #e1eaec}td:first-child,th:first-child{text-align:left}th{font-size:12px;color:#506874;font-weight:600}button,select,input{font:inherit;border:1px solid #c6d5dc;background:white;color:#1b3a4b;border-radius:7px;padding:7px 10px;line-height:1.3}button,select{cursor:pointer}button:disabled{opacity:.42;cursor:default}button.active,button:hover:enabled{color:white;background:#066c62;border-color:#066c62}label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:650;color:#506874}select,input{font-size:13px;font-weight:450;min-height:36px}input{width:116px}.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:16px 0}#list th{padding:0 3px;background:#ecf2f4}#list th button{font-weight:650;padding:9px 5px;background:none;border:0;color:#3b5365}#list th button:hover,#list th button.sorted{color:#00675e;background:#d9eeeb}#list tbody tr{cursor:pointer}#list tbody tr:hover{background:#edf6f5}#list td{padding:8px}#list td:first-child{color:#00695d;font-weight:650}summary{cursor:pointer;font-weight:650;margin-top:12px}details{border-top:1px solid #e1eaec;margin-top:14px}details p{margin:8px 0 0}.scroll{overflow:auto}#params{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:10px}#params div{font-size:13px;overflow-wrap:anywhere}#params b{display:block;font-size:13px}.ok{color:#00695d;font-weight:650}.controls{margin-top:15px}#summary p{line-height:1.45}.bar{height:6px;position:relative;background:#e8eef1;border-radius:4px;margin:7px 0}.bar i{position:absolute;background:#00766b;height:6px;border-radius:4px}.bar b{position:absolute;width:3px;height:12px;background:#b55c16;top:-3px}.bar em{position:absolute;height:10px;top:-2px;border-left:1px solid #354c5a}.subline{margin:10px 0 6px;font-size:12px;color:#526675}.subline b{color:#aa500b}.subline i{color:#00695d;font-style:normal;font-weight:700}.hidden{display:none}a{color:#00665d}footer{margin:20px 2px 30px}
+@media(max-width:1060px){.grid{grid-template-columns:1fr 1fr}.grid>div:first-child{grid-column:span 2}#params{grid-template-columns:repeat(3,1fr)}}@media(max-width:710px){main{padding:14px}.panel{padding:14px}.cards{grid-template-columns:1fr 1fr;gap:7px}.grid{grid-template-columns:1fr}.grid>div:first-child{grid-column:1}.card strong{font-size:20px}#params{grid-template-columns:1fr 1fr}td,th{padding:6px 3px}table{font-size:12px}th{font-size:11px}button{font-size:12px}.card small{font-size:11px}.row{gap:6px}.filters{gap:10px}h2{font-size:18px}}
+</style>
+<main><header><div class="eyebrow">41-state open system &nbsp; / &nbsp; 120 ms per pulse &nbsp; / &nbsp; zero gap</div>
+<h1>How does the single-pulse fit change the order effect?</h1>
+<p>Only Kiani’s five single-pulse means entered the fits. The table includes optimized solutions and nonoptimal parameter samples. All five parameters varied. Each candidate was frozen before predicting both orders of the three unequal pairs. <strong>BASE</strong> is the original independent fit. Choosing a candidate using double-pulse outcomes is exploratory.</p>
+<p style="margin-top:5px">The model uses a 0 ms gap. Kiani’s double-pulse observations pool 0, 120, 360 and 1,080 ms gaps. Differences are in percentage points (pp).</p></header>
+<p id="loading" class="panel">Opening the frozen predictions…</p>
+<div id="app" class="hidden">
+<section class="panel" id="detail">
+<div class="row spread"><div class="row"><h2 id="identifier"></h2><span class="chip" id="status"></span></div><div class="row" id="presets"></div></div>
+<div class="cards" id="summary"></div>
+<div class="grid">
+<div><h3>Order effects</h3><p>Weak → strong minus strong → weak, in pp</p><div id="effects"></div>
+<div class="subline"><i>Selected</i> bars start at zero. <b>Kiani</b> ticks mark pooled effects.</div>
+<p id="criteria"></p></div>
+<div><h3>Single-pulse accuracy</h3><p>Coherence and accuracy in %</p><div id="singles"></div><p id="singleextra" class="note"></p></div>
+<div><h3>Double-pulse accuracy</h3><p>Each ordered pair in % · Kiani pooled across gaps</p><div id="doubles"></div><p id="peak" class="note"></p></div>
+</div>
+<details><summary>Five physical parameters and effective rates</summary><div id="params"></div>
+<p>Coherence enters in percent units and time in seconds. D<sub>Q</sub> and D<sub>M</sub> denote σ², already squared. The effective rates multiply the two quantum parameters by 1 − α and the two classical parameters by α. Different physical vectors can give the same four products.</p></details>
+</section>
+<section class="panel"><div class="row spread"><h2>Frozen candidates</h2><span class="chip" id="count"></span></div>
+<p>Choose a row to compare it with BASE and Kiani. Click a heading to sort. Filters apply to the table only.</p>
+<div class="filters">
+<label>Candidate ID<input id="search" type="search" placeholder="BASE or C…" spellcheck="false"></label>
+<label>Single RMSE<select id="rmse"><option value="6">All ≤ 6 pp</option><option value="5">≤ 5 pp · main set</option><option value="4">≤ 4 pp</option><option value="3.5">≤ 3.5 pp</option><option value="3.1116962630101053">≤ BASE + 0.20 pp</option><option value="-5">5–6 pp · sensitivity</option></select></label>
+<label>Largest order error<select id="error"><option value="100">Any</option><option value="5">≤ 5 pp</option><option value="4">≤ 4 pp</option><option value="3">≤ 3 pp</option></select></label>
+<label>Pattern<select id="pattern"><option value="0">All patterns</option><option value="1">6.4 → 12.8 highest</option><option value="2">Peak and Δ₂ &gt; Δ₃ &gt; 0</option><option value="4">Above and Δ₁ &lt; 0</option><option value="8">Full pattern</option></select></label>
+<button id="reset">Reset</button></div>
+<div class="scroll"><table id="list"><thead id="head"></thead><tbody id="rows"></tbody></table></div>
+<div class="row spread controls"><small id="range"></small><div class="row"><button id="first">First</button><button id="prev">Previous</button><button id="next">Next</button><button id="last">Last</button></div></div>
+<details open><summary>Reading the comparison</summary>
+<p>Δ₁, Δ₂ and Δ₃ correspond to 3.2/6.4%, 3.2/12.8% and 6.4/12.8%. A negative value indicates primacy. The full pattern requires −5 ≤ Δ₁ &lt; 0, Δ₂ within 2 pp of Kiani’s +5.07 pp, Δ₂ &gt; Δ₃ &gt; 0 and peak accuracy for 6.4 → 12.8%. The six-order error limit is a separate filter.</p>
+<p>Loss is 1,000 times the summed Bernoulli KL divergence over five equally weighted single-pulse means. Single RMSE measures error across those five points. Effect RMSE compares three order effects, double RMSE compares six accuracies, and max error is the largest absolute discrepancy among the six. Filters use unrounded predictions. The density of sampled candidates depends on the search design.</p>
+<p>The 4 pp and 5 pp picks first require peak accuracy and Δ₂ &gt; Δ₃ &gt; 0 under the specified error limit and single RMSE ≤ 5 pp. The comparison favors the full pattern, then lower effect RMSE, then lower single loss. The Middle +5.07 example has the lowest single loss among those passing the peak, recency ranking and 5 pp error rules with Δ₂ rounding to +5.07. Two additional primacy examples relax the ranking rule. Among candidates with weak primacy, both other effects positive, the right peak order and every error ≤ 5 pp, one has the lowest effect RMSE and the other is closest to the middle target. Uncapped error removes the order limit. Check the displayed criteria for any unmet features. These picks use the observed double-pulse results and require independent validation.</p></details></section></div>
+<footer><p>Digitized means from Kiani, Churchland &amp; Shadlen (2013), <a href="https://doi.org/10.1523/JNEUROSCI.2094-13.2013">Figures 2A and 3</a>. All predictions are stored locally.</p></footer></main>
+<script id="data" type="application/octet-stream">@@DATA@@</script>
+<script>
+'use strict';
+const $=q=>document.getElementById(q), picks=@@PICKS@@, obs=[0,0,0,0,0,...@@OBS@@], n=@@SIZE@@, pageSize=20;
+const num=(x,d=2)=>x.toFixed(d).replace('-','−'), signed=x=>(x>0?'+':'')+num(x), fmt=x=>x.toLocaleString('en-US');
+const id=i=>i?'C'+String(i).padStart(5,'0'):'BASE', val=(i,j)=>a[i*27+j], labels=['3.2 / 6.4','3.2 / 12.8','6.4 / 12.8','3.2','6.4','12.8','25.6','51.2','3.2 → 6.4','6.4 → 3.2','3.2 → 12.8','12.8 → 3.2','6.4 → 12.8','12.8 → 6.4'];
+let a, entries=[], page=0, sort=-1, dir=1, active=0;
+const shortcuts=[['Original','BASE'],['Middle +5.07',picks.middle],['5 pp limit',picks.primary],['Primacy',picks.primacy],['Near +5 with primacy',picks.primacy_middle],['4 pp limit',picks.stricter],['Uncapped error',picks.any_error]].filter((q,i,s)=>q[1]&&s.findIndex(k=>k[1]===q[1])===i);
+const cols=[['ID',-1],['Single RMSE',0],['Loss',1],['Δ₁',5],['Δ₂',6],['Δ₃',7],['Effect RMSE',4],['Double RMSE',2],['Max error',3],['Pattern',26]];
+function details(i){
+ active=i;
+ const v=j=>val(i,j),b=j=>val(0,j), flags=v(26);
+ $('identifier').textContent=id(i);
+ $('status').textContent=!i?'Independent baseline':v(0)>5?'Exploratory · sensitivity':'Exploratory';
+ $('presets').innerHTML=shortcuts.map(([name,key])=>'<button class="'+(key===id(i)?'active':'')+'" data-key="'+key+'">'+name+'</button>').join('');
+ $('summary').innerHTML=[['Single RMSE',0],['Single loss',1],['Effect RMSE',4],['Largest order error',3]].map(([l,j])=>'<div class="card"><small>'+l+'</small><strong>'+num(v(j),j===1?3:2)+'<span>'+(j===1?'':' pp')+'</span></strong><small>BASE '+num(b(j),j===1?3:2)+'</small></div>').join('');
+ const extent=[-5,13,...[5,6,7].map(v)],min=Math.min(...extent),max=Math.max(...extent), pos=x=>4+92*(x-min)/(max-min);
+ function table(start,end,header){
+  let s='<div class="scroll"><table><thead><tr><th>'+header+'</th><th>Kiani</th><th>BASE</th><th class="selected">Selected</th></tr></thead><tbody>';
+  const fn=start===5?signed:num;
+  for(let j=start;j<end;j++){
+   s+='<tr><td>'+labels[j-5]+'</td><td>'+fn(obs[j])+'</td><td>'+fn(b(j))+'</td><td class="selected">'+fn(v(j))+'</td></tr>';
+   if(start===5)s+='<tr><td colspan="4" style="padding:0 6px;border:0"><div class="bar"><i style="left:'+pos(Math.min(0,v(j)))+'%;width:'+Math.abs(pos(v(j))-pos(0))+'%"></i><em style="left:'+pos(0)+'%"></em><b style="left:'+pos(obs[j])+'%"></b></div></td></tr>';
+  }
+  return s+'</tbody></table></div>'
+ }
+ $('effects').innerHTML=table(5,8,'Pair (%)');
+ $('singles').innerHTML=table(8,13,'Strength');
+ $('doubles').innerHTML=table(13,19,'Order');
+ $('singleextra').textContent='MAE '+num(v(24))+' pp · R² '+num(v(25),4);
+ const peak=[13,14,15,16,17,18].sort((a,b)=>v(b)-v(a))[0];
+ $('peak').textContent='Highest at '+labels[peak-5]+'% ('+num(v(peak))+'%).';
+ const unmet=[];
+ if(!(v(5)<0&&v(5)>=-5))unmet.push('weak primacy');
+ if(Math.abs(v(6)-obs[6])>2)unmet.push('moderate Δ₂');
+ if(!(v(6)>v(7)&&v(7)>0))unmet.push('Δ₂ > Δ₃ > 0');
+ if(!(flags&1))unmet.push('peak order');
+ $('criteria').innerHTML=(unmet.length?'<span class="warn">Missing '+unmet.join(', ')+'.</span>':'<b class="ok">Full pattern matched.</b>')+' '+(v(3)<=4?'All six errors ≤ 4 pp.':v(3)<=5?'All six errors ≤ 5 pp.':'At least one error exceeds 5 pp.');
+ $('params').innerHTML=['μ<sub>Q</sub>','D<sub>Q</sub>','μ<sub>M</sub>','D<sub>M</sub>','α'].map((sym,j)=>'<div><b>'+sym+'</b>'+v(19+j)+(j<4?'<br><small>Effective '+(v(19+j)*(j<2?1-v(23):v(23))).toPrecision(7)+'</small>':'')+'</div>').join('');
+}
+function show(){
+ const offset=page*pageSize, end=Math.min(offset+pageSize,entries.length);
+ $('head').innerHTML='<tr>'+cols.map(([l,j])=>'<th><button data-sort="'+j+'" class="'+(sort===j?'sorted':'')+'">'+l+(sort===j?(dir>0?' ↑':' ↓'):'')+'</button></th>').join('')+'</tr>';
+ $('rows').innerHTML=entries.slice(offset,end).map(i=>'<tr data-idx="'+i+'" tabindex="0" class="'+(i===active?'selected':'')+'">'+cols.map(([l,j])=>{
+ let x=val(i,j);
+ return '<td>'+(j===-1?id(i):j===26?x&8?'Full':x&4?'Signs + peak':x&2?'Rank + peak':x&1?'Peak':'—':j>=5&&j<=7?signed(x):num(x,j===1?3:2))+'</td>'
+ }).join('')+'</tr>').join('')||'<tr><td colspan="10">No rows match these filters. Reset to show the full sample.</td></tr>';
+ $('count').textContent=fmt(entries.length)+' of '+fmt(n);
+ $('range').textContent=entries.length?'Rows '+fmt(offset+1)+'–'+fmt(end)+' of '+fmt(entries.length):'No matches';
+ $('prev').disabled=$('first').disabled=page===0;
+ $('next').disabled=$('last').disabled=end>=entries.length;
+}
+function filter(){
+ const q=$('search').value.trim().toUpperCase(),s=+$('rmse').value,e=+$('error').value,f=+$('pattern').value;
+ entries=[]; page=0;
+ for(let i=0;i<n;i++){
+   if((s<0?val(i,0)<=5:val(i,0)>s)||val(i,3)>e||(f&&!(val(i,26)&f))||(q&&!id(i).includes(q)))continue;
+   entries.push(i)
+ }
+ if(sort>=0)entries.sort((i,j)=>dir*(val(i,sort)-val(j,sort))||i-j);
+ else if(dir<0)entries.reverse();
+ show();
+}
+function pick(i){details(i);show();$('detail').scrollIntoView({block:'start'});}
+async function init(){
+ const text=atob($('data').textContent), buf=new Uint8Array(text.length);
+ for(let i=0;i<buf.length;i++)buf[i]=text.charCodeAt(i);
+ const stream=new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'));
+ const packed=new Uint8Array(await new Response(stream).arrayBuffer());
+ if(packed.length!==n*27*8)throw Error('Incomplete file');
+ const bytes=new Uint8Array(packed.length);
+ for(let j=0;j<8;j++)for(let i=0;i<bytes.length/8;i++)bytes[8*i+j]=packed[j*bytes.length/8+i];
+ a=new Float64Array(bytes.buffer);
+ if(!(val(0,0)>2.91&&val(0,0)<2.92))throw Error('Unexpected data format');
+ $('data').remove();
+ $('presets').onclick=e=>{let key=e.target.dataset.key;if(key)pick(key==='BASE'?0:+key.slice(1))};
+ $('rows').onclick=e=>{let r=e.target.closest('tr[data-idx]');if(r)pick(+r.dataset.idx)};
+ $('rows').onkeydown=e=>{if(e.key==='Enter')e.target.click()};
+ $('head').onclick=e=>{let j=e.target.dataset.sort;if(j===undefined)return;dir=+j===sort?-dir:1;sort=+j;filter()};
+ for(let k of ['search','rmse','error','pattern'])$(k).oninput=filter;
+ $('reset').onclick=()=>{$('search').value='';for(let k of ['rmse','error','pattern'])$(k).selectedIndex=0;sort=-1;dir=1;filter()};
+ $('prev').onclick=()=>{page--;show()}; $('next').onclick=()=>{page++;show()};
+ $('first').onclick=()=>{page=0;show()};$('last').onclick=()=>{page=Math.max(0,Math.ceil(entries.length/pageSize)-1);show()};
+ details(picks.middle?+picks.middle.slice(1):0);filter();
+ $('loading').remove();$('app').classList.remove('hidden');
+}
+init().catch(err=>{$('loading').textContent='Open the saved HTML in a current Chrome, Firefox, Edge or Safari browser. '+err.message});
+</script></html>

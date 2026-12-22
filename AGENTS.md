@@ -1,0 +1,9 @@
+# Private research workflow
+
+Work only in the private repository owned by `sarapalizdar4`. Never publish publicly, force-push, rewrite history or overwrite saved results. The owner requests a separate Git commit for each subsequent completed analysis, including tests and documentation.
+
+1. Read the root README and provenance notes. Treat `analyses/` and `docs/snapshot.sha256` as immutable historical records. Put each future analysis in a fresh `studies/YYYY-MM-DD_short-name/` directory, including its inputs or references, executable scripts, exact parameter vectors, seeds, results, figures and numerical verification. Give a correction its own directory and link to the original.
+2. Keep raw participant information, unreleased coauthor manuscripts, secrets and authentication files outside the checkout. Use named paths for staging. Review every added file, including image and document metadata.
+3. Identify the estimation data, the frozen state, the comparison data, the selection rule and any future-data access. Classify any selection informed by observed double-pulse outcomes as exploratory. Preserve unsuccessful fits, uncertainty and numerical tolerances.
+4. Add regression tests under `tests/`, update the study index, dependencies as needed and CHANGELOG.md, and run `make check` plus the study's replay. Run `make full` when shared calculations change. State what was reproduced.
+5. Commit each completed study with its tests and documentation. Verify the signed-in owner, repository identity and private visibility immediately before any push. Use `python scripts/private_sync.py --update` for a normal fast-forward update of the verified main branch. Check the returned remote SHA. Stop on mismatched identity, visibility, history or access, keep the local commit and report the blocker.
